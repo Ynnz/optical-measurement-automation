@@ -25,14 +25,15 @@ No physical hardware is required.
 
 ## System Architecture
 
-```mermaid
-flowchart LR
-    C[Python Controller] <-->|TCP Commands and Responses| S[Device Simulator]
-    S --> M[Positioning Stage Model]
-    S --> O[Optical Intensity Model]
-    C --> A[Measurement Analysis]
-    A --> D[CSV Export]
-    A --> P[Measurement Visualization]
+```text
+Python Controller <-- TCP Commands/Responses --> Device Simulator
+       |                                              |
+       |                                      Positioning Stage
+       |                                      Optical Sensor Model
+       |
+       +-- Measurement Analysis
+       +-- CSV Export
+       +-- Measurement Visualization
 ```
 
 The controller communicates with the simulated device using a
