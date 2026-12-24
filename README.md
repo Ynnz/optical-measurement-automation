@@ -22,6 +22,7 @@ No physical hardware is required.
 - CSV data export and visualization with Matplotlib.
 - Automated unit and TCP integration testing with pytest.
 - Automatic simulator startup and teardown during testing.
+- Continuous integration (CI) with GitHub Actions to automatically run unit and integration tests on pushes and pull requests.
 
 ## System Architecture
 
@@ -157,4 +158,3 @@ Potential future improvements include:
 - Simulation of measurement noise and device movement delays.
 - Multi-axis optical alignment.
 - More efficient alignment algorithms.
-- Continuous integration using GitHub Actions.
